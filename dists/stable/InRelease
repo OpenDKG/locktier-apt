@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 28 Dec 2026 00:19:36 +0000
+Description: Official LockTier Debian/Ubuntu APT repository
+Label: LockTier
+Origin: OpenDKG LockTier
+Suite: stable
+MD5Sum:
+ 8a7268fb9b0e956e9897d863db2ccca6              208 Release
+ 9354070f77805469bd295cd109bb4d93             1633 main/binary-amd64/Packages
+ 9e547beaeed3539308d63802a60f559f              951 main/binary-amd64/Packages.gz
+SHA1:
+ 3286be1d853fd7e806efe187396370a6af1d9079              208 Release
+ 9350cd8fd2f3401db8f3f6f73e8128cdfc5f03a6             1633 main/binary-amd64/Packages
+ 0998b66a53aeb1c4d1e1a5c76e6a4a38a16ff716              951 main/binary-amd64/Packages.gz
+SHA256:
+ 3eb26b656657ebb821156f4d45e67ec8457c366bab668221f54bd1631f628a28              208 Release
+ cb52f71b7e867b1a6a76a47e3c47ae8aab57862c9b3bd78ae6fa1e4d72a70e90             1633 main/binary-amd64/Packages
+ 44d4a4a5c1575d3ae7049a89f6e28df5c3acb2a69ca97959bebb3dd251979b42              951 main/binary-amd64/Packages.gz
+SHA512:
+ 95fc2b1e0c4db9918db6d00cf0c72215346cbbba58a2bee6e93d5bcf1cd8c1d00d0693ab5aba3390172527c57744be1c0f35499777ce1bb7c858a6ae5586b036              208 Release
+ 9ab1cbafc4417c7124d5cdaaac032e1ca7d98b9116c0caa7eb1d1d976f01cf206f72dd6c47844f218e8d68bfc43b4406880ee494abf4deada241286ac5eab783             1633 main/binary-amd64/Packages
+ 57b0ffa18323ceb9338078468aa72451ab4b53ce1d6f57e38215ce88561046f7909ad3ee64505d1c4f4eec9194f2de396a0c368574c0d0907aaa3bcb51b07d91              951 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEgxQ2dNgYiKBzjHxcj9D88t6kmZ0FAmsxqxgACgkQj9D88t6k
+mZ1Y5g/+LIvL1PG/IRP184NtyWplwzljmxZPtAc6+82gLi1zHWjTDAj8oiGc+ByG
+8WTSno1z7zvPIX+rQhvqTgwVelJOSnO9m+d70IWmYiTpuqYhMQJdiUvT6rLC3bVo
+OpLDX2T3NMKG6vpMwWpZjtaUFQTiaZ7A84Ffk800aYH4uslt2wQjcMUpUm6zgRYp
+252JivVC89Ns7cjnKEkpk7z65pX2l5U9i8iF22wks/49mP946VlbgsDze+GONVhG
+SrTLM7wLLApyLUl/BGJ1DzUAIxxfpMSqGBe/weC4srpn/uMv5Dp6rGMQRy4DbFiK
+y6k2NoNxG/vZZFf+5KZvZWJLO/WI6nAnk1QTTKsq9NXx27e1DQK9CqVffe17CLrt
+qpIsYm6Ni+MZ4R1T4FHIQBmWw8zUtAGAvBrljZuEqZ73ZEwU6HOvTmPtL8SdqNPK
+Im/kO7tFevsD8GqBNQEeAhX9i+bdpa2GWi1F7eurLrA1ZQXjqkcDOv2KwtrFUAs+
+lsovo/LCrj+K8raWrzvWF0WWqaGxx7AgH/Kq0c5zqsfffkj/HkZNtCOSi8DILnfy
+Q2cZ+wbV8/mwrFzKfVRMfE9aUCXEm2V4NZ4MVuYj6vG+p/Eky4N9YZTESpZtziUc
+WMzzDKARnwlCZutUmle+VaqhiIR7xNggZjmIfCtKbABCv5K0pZY=
+=EV1x
+-----END PGP SIGNATURE-----
