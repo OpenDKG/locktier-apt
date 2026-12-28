@@ -25,3 +25,30 @@ Description: Network and AI agent security (desktop app + locktierd service)
  /var/lib/locktier). Rules are enforced with nftables (socket cgroupv2) and, when
  bpftool and a BTF-enabled kernel are available, a connect-time eBPF layer.
 
+Package: locktier-firewall
+Version: 1.3.6
+Architecture: amd64
+Maintainer: The LockTier contributors <51213010+a-51-50@users.noreply.github.com>
+Installed-Size: 236980
+Depends: libbpf1 (>= 1:0.0.9), libc6 (>= 2.34), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.3), libstdc++6 (>= 10.2), libicu76 | libicu74 | libicu72 | libicu70, libssl3t64 | libssl3, zlib1g, libx11-6, libxext6, libxrender1, libxi6, libxcursor1, libxrandr2, libice6, libsm6, libfreetype6, nftables, polkitd | policykit-1, pkexec | policykit-1, systemd
+Recommends: linux-tools-common | bpftool, libsecret-1-0, gnome-shell-extension-appindicator | plasma-workspace
+Conflicts: locktier (<< 1000)
+Replaces: locktier (<< 1000)
+Filename: pool/main/l/locktier-firewall/locktier-firewall_1.3.6_amd64.deb
+Size: 74341284
+MD5sum: 9ab6a543793a90dc142697049ee5ba20
+SHA1: 7202400da886af5e483feaff428cd86968c1af51
+SHA256: 605f2783dd2820a09da6f228ebd4cea43d6ab250506252d624bc689c1eed39f4
+Section: net
+Priority: optional
+Homepage: https://github.com/OpenDKG/LockTier
+Description: Network and AI agent security (desktop app + locktierd service)
+ LockTier is a free, open-source per-application firewall with connection
+ monitoring, history, Privacy Shield DNS filtering and AI-agent awareness.
+ .
+ This package installs the desktop application under /usr/lib/locktier-firewall
+ and a launcher in /usr/bin, plus the privileged background service locktierd as
+ a systemd unit (root-owned image in /usr/libexec/locktier, data in
+ /var/lib/locktier). Rules are enforced with nftables (socket cgroupv2) and, when
+ bpftool and a BTF-enabled kernel are available, a connect-time eBPF layer.
+
