@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 31 Dec 2026 04:44:03 +0000
+Date: Thu, 31 Dec 2026 05:00:22 +0000
 Description: Official LockTier Debian/Ubuntu APT repository
 Label: LockTier
 Origin: OpenDKG LockTier
 Suite: stable
 MD5Sum:
- 42e77c485ff465630bcae31a1b470642              208 Release
- 5ab1348e7ca9dad11a540fb286ac9f40            13064 main/binary-amd64/Packages
- 8e1dd6a58da0c0d42b56aaec802c9f05             1833 main/binary-amd64/Packages.gz
+ 641f17e5d2a0ae7a81b74c86f05a1f03              208 Release
+ 8b500bcde868c078080a3124e440d0b7            14697 main/binary-amd64/Packages
+ 764df613514e4f5589c48c0049c5a849             1949 main/binary-amd64/Packages.gz
 SHA1:
- daef4ec32ad64a8ae644207155b2c996dc122b5f              208 Release
- 6c547400fc2cfb544573870f1bf640fca8bed8fc            13064 main/binary-amd64/Packages
- bda21acace75e671ce3bc8c02b443bdec40d7672             1833 main/binary-amd64/Packages.gz
+ b6bf5f21fd6736d9a901dd7b1a1a4367488f6f12              208 Release
+ be1ef07bdf064d600633cfd411f7f0c48a245aba            14697 main/binary-amd64/Packages
+ 3613b73b39852d11ca197342af173179fa31a01a             1949 main/binary-amd64/Packages.gz
 SHA256:
- 134f78c6199cd84a5135fc0e942ecc29d05195cc23eb2e8437a605cd5733609c              208 Release
- 0dd82395db82802dea5f905914543f6cc199de2d61d7ad8c3b9e79e535557d01            13064 main/binary-amd64/Packages
- c728eb29c03d6300bf5fbd3f42c4bb5f7ec3955008c119e6040c970f782b1e02             1833 main/binary-amd64/Packages.gz
+ 3590b754a43e49315619c8bfcc23a6a04e986aed21448a7b82c61bac62bd166c              208 Release
+ aee442ee830260cbee46fe496387271772ce43522673aede3cf1e48c2bd0769e            14697 main/binary-amd64/Packages
+ 4c0cf2b4367c933a4490159fee0f351b4ab98a901441fb86740b81128452455f             1949 main/binary-amd64/Packages.gz
 SHA512:
- b1de3a182fadaa64d8881911aef03b0c3cbcab549987bf8349bb7f44823e55df962bd01fd2db4981d2fe36d49ddc33f0a77f8fa60da5e97629ccb40e6b557884              208 Release
- bcac1e3ef6474047a101f82108511444df2ef01713be75941d93344e618db9de097fe25d5ab697b33880f853e25d7232616a335d8a789afb8afdcedb566cde77            13064 main/binary-amd64/Packages
- 2784955e0ee0c7f19c9ef45e777e2309d2de82bdbad50fd2654c31495d402b3f23fede1823bd6b8be86ebda67d19216ce582eb95f5aa6ad81444e6e2ee8d6f1c             1833 main/binary-amd64/Packages.gz
+ ce3a2e6fa062889e1c290ba3a676ab845d619a0cc8ea01bc56f8b2e9e10da66267bf9a1f846308a8115b9f4d9286f679999e1bbe582c05ba2078a506e907153d              208 Release
+ 832b494cd078f806d1f2ecabac326dfa70a14755d40dadb51756f627b23c859889fafbda7e12074023c7d07e8ca534b2009423c5a078698d04c966d8f37e4fd8            14697 main/binary-amd64/Packages
+ 53000e81eefd77586c865ca8db4e71791595b8ca0317f71acec8d33bb1e0cf5f20515c461f20b9b021ed97a440cc43a81898cd915436ed48680d86235ffb83b8             1949 main/binary-amd64/Packages.gz
